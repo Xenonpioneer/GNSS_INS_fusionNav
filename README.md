@@ -23,7 +23,7 @@ mkdir build && cd build
 cmake .. -DCMAKE_BUILD_TYPE=Release
 make -j4
 ./my_fusion_node
-
+```
 [IMU 硬件中断 (高频 200Hz)]             [GNSS 硬件中断 (低频 1Hz)]
              |                                       |
              v                                       v
