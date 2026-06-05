@@ -60,7 +60,7 @@ bool ESKF_FusionEngine::alignData(double gnss_time, IMUFrame& result){
 
     if(imu_buffer_.empty()) return false;
     if(gnss_time < imu_buffer_.front().toSec() 
-        || imu_buffer_.back().toSec()) return false;
+        || gnss_time > imu_buffer_.back().toSec()) return false;
 
     // 二分定位
     auto right_it = std::upper_bound(
