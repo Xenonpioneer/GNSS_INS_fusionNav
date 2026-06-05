@@ -15,7 +15,7 @@
 ## 3. 依赖项 (Dependencies)
 - **C++ Standard**: C++14 或以上
 - **CMake**: >= 3.10
-- **Eigen3**: 用于底层矩阵与四元数运算
+- **Eigen3**: 用于底层矩阵运算
 
 ## 4. 编译与运行指南 (Build & Run)
 ```bash
