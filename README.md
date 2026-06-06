@@ -1,7 +1,7 @@
 # GNSS_INS_fusionNav
 
 ## 1. 项目简介
-本项目是一个基于 C++11 开发的 Error-State Kalman Filter (ESKF) 紧组合导航仿真引擎。
+本项目是一个基于 C++14 开发的 Error-State Kalman Filter (ESKF) 紧组合导航仿真引擎。
 主要用于验证在恶劣观测条件下（如高斯白噪声、钟差漂移、传感器时间戳错位）的滤波器收敛性与鲁棒性。
 
 ## 2. 核心特性 (Features)
